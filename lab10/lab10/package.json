@@ -1,0 +1,20 @@
+{
+  "name": "cse343-lab10-backend",
+  "version": "1.0.0",
+  "description": "CSE343 Web Development Lab 10 - Docker, Railway & GitHub Actions CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
